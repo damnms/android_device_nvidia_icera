@@ -14,6 +14,9 @@
 # limitations under the License.
 #
 
+# Android.mk only sees board variables, not the product one from icera.mk
+TARGET_TEGRA_MODEM := icera
+
 ifneq ($(BOARD_VENDORIMAGE_FILE_SYSTEM_TYPE),)
 TARGET_LD_SHIM_LIBS += \
     /vendor/bin/icera-switcherd|/system/lib64/liblog.so \

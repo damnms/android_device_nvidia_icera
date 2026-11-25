@@ -13,5 +13,10 @@
 # limitations under the License.
 
 LOCAL_PATH := $(call my-dir)
+COMMON_BUILD_PATH := device/nvidia/tegra-common/vendor/build
+
+# Kati reads device/nvidia/icera before tegra-common, which defines the
+# BUILD_NVIDIA_*_PREBUILT macros; without them the modules stay undefined.
+include $(COMMON_BUILD_PATH)/macros.mk
 
 include $(call all-makefiles-under,$(LOCAL_PATH))

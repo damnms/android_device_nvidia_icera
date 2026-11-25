@@ -24,7 +24,7 @@ PRODUCT_PACKAGES += \
 
 # Ril Shim
 PRODUCT_PACKAGES += \
-    libcutils_shim
+    libicera_shim
 
 # Overlay Package
 PRODUCT_PACKAGES += \

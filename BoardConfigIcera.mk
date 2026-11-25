@@ -18,10 +18,10 @@ ifneq ($(BOARD_VENDORIMAGE_FILE_SYSTEM_TYPE),)
 TARGET_LD_SHIM_LIBS += \
     /vendor/bin/icera-switcherd|/system/lib64/liblog.so \
     /vendor/lib64/libril-icera.so|/system/lib64/liblog.so \
-    /vendor/lib64/libril-icera.so|/vendor/lib64/libcutils_shim.so
+    /vendor/lib64/libril-icera.so|/vendor/lib64/libicera_shim.so
 else
 TARGET_LD_SHIM_LIBS += \
     /system/vendor/bin/icera-switcherd|/system/lib/liblog.so \
     /system/vendor/lib/libril-icera.so|/system/lib/liblog.so \
-    /system/vendor/lib/libril-icera.so|/system/vendor/lib/libcutils_shim.so
+    /system/vendor/lib/libril-icera.so|/system/vendor/lib/libicera_shim.so
 endif
